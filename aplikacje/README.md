@@ -4,6 +4,7 @@ Instaluje się je na zegarku, w aplikacji Sklep. [Przejdź do systemów](https:/
 
 | Aplikacja | Wersja | Data | Opis | Plik |
 |---|---|---|---|---|
+| Budzik | 0.1.0 | 2026-12-28 | Do pięciu budzików z dniami tygodnia, dźwięk i wibracja, drzemka także przyciskiem z boku. Mądre budzenie razem z aplikacją Sen. | [budzik_v0.1.0.sxp](budzik_v0.1.0.sxp) |
 | ClaudeAI | 0.1.1 | 2026-12-28 | Rozmowa z Claude na zegarku. Klucz ustawiasz w zakładce AI. | [claude_v0.1.1.sxp](claude_v0.1.1.sxp) |
 | Kroki | 0.1.1 | 2026-12-28 | Kroki z dzisiaj, cel dzienny i wykres z 7 dni. Pokazuje też przybliżony dystans i kalorie. | [kroki_v0.1.1.sxp](kroki_v0.1.1.sxp) |
 | Mecze | 0.1.0 | 2026-12-28 | Ekstraklasa, Bundesliga, 2. Bundesliga i Puchar Niemiec: kolejki, wyniki, strzelcy lig niemieckich i tabele. Bez konta. Dane: TheSportsDB i OpenLigaDB. | [mecze_v0.1.0.sxp](mecze_v0.1.0.sxp) |
