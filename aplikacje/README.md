@@ -6,6 +6,7 @@ Instaluje się je na zegarku, w aplikacji Sklep. [Przejdź do systemów](https:/
 |---|---|---|---|---|
 | ClaudeAI | 0.1.1 | 2026-12-28 | Rozmowa z Claude na zegarku. Klucz ustawiasz w zakładce AI. | [claude_v0.1.1.sxp](claude_v0.1.1.sxp) |
 | Kroki | 0.1.1 | 2026-12-28 | Kroki z dzisiaj, cel dzienny i wykres z 7 dni. Pokazuje też przybliżony dystans i kalorie. | [kroki_v0.1.1.sxp](kroki_v0.1.1.sxp) |
+| Mecze | 0.1.0 | 2026-12-28 | Ekstraklasa, Bundesliga, 2. Bundesliga i Puchar Niemiec: kolejki, wyniki, strzelcy lig niemieckich i tabele. Bez konta. Dane: TheSportsDB i OpenLigaDB. | [mecze_v0.1.0.sxp](mecze_v0.1.0.sxp) |
 | Odjazdy | 0.1.0 | 2026-12-28 | Autobusy, tramwaje i pociągi z wybranego przystanku, z opóźnieniami na żywo tam, gdzie miasto je podaje. Bez konta. Kod na licencji MIT. Dane: transitous.org/sources. | [odjazdy_v0.1.0.sxp](odjazdy_v0.1.0.sxp) |
 | Pogoda | 0.1.0 | 2026-12-28 | Prognoza na teraz, godziny i 7 dni, ostrzeżenia IMGW dla Twojego powiatu i jakość powietrza GIOŚ. Miasto rozpoznaje sama, dotknij nazwy, żeby zmienić. Bez konta. | [pogoda_v0.1.0.sxp](pogoda_v0.1.0.sxp) |
 | Radio | 0.1.0 | 2026-12-28 | Stacje internetowe MP3 z całego świata: popularne w Twoim kraju, szukanie, ulubione i samoczynne wyłączanie. Gra też w tle i przy zgaszonym ekranie. Zapas dźwięku pomaga przy słabym Wi-Fi. | [radio_v0.1.0.sxp](radio_v0.1.0.sxp) |
