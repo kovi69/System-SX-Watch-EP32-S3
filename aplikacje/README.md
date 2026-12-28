@@ -7,4 +7,5 @@ Instaluje się je na zegarku, w aplikacji Sklep. [Przejdź do systemów](https:/
 | ClaudeAI | 0.1.1 | 2026-12-28 | Rozmowa z Claude na zegarku. Klucz ustawiasz w zakładce AI. | [claude_v0.1.1.sxp](claude_v0.1.1.sxp) |
 | Kroki | 0.1.1 | 2026-12-28 | Kroki z dzisiaj, cel dzienny i wykres z 7 dni. Pokazuje też przybliżony dystans i kalorie. | [kroki_v0.1.1.sxp](kroki_v0.1.1.sxp) |
 | Pogoda | 0.1.0 | 2026-12-28 | Prognoza na teraz, godziny i 7 dni, ostrzeżenia IMGW dla Twojego powiatu i jakość powietrza GIOŚ. Miasto rozpoznaje sama, dotknij nazwy, żeby zmienić. Bez konta. | [pogoda_v0.1.0.sxp](pogoda_v0.1.0.sxp) |
+| Radio | 0.1.0 | 2026-12-28 | Stacje internetowe MP3 z całego świata: popularne w Twoim kraju, szukanie, ulubione i samoczynne wyłączanie. Gra też w tle i przy zgaszonym ekranie. Zapas dźwięku pomaga przy słabym Wi-Fi. | [radio_v0.1.0.sxp](radio_v0.1.0.sxp) |
 | Zegar | 0.4.2 | 2026-12-28 | 11 tarcz na cały ekran, z baterią i Wi-Fi. Przesuń w górę lub w dół, żeby zmienić tarczę, w prawo kalendarz, informacje o dniu i lista dni wolnych, w lewo ustawienia. | [zegar_v0.4.2.sxp](zegar_v0.4.2.sxp) |
