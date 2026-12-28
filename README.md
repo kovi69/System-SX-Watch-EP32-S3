@@ -1,1 +1,1 @@
-# System-SX-Watch-SP32-S3
+# System-SX-Watch-EP32-S3
