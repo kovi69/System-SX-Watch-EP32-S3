@@ -1,0 +1,20 @@
+# SX Watch apps
+
+Install these on the watch, in the Store app. [System versions](https://github.com/kovi69/System-SX-Watch-EP32-S3/tree/HEAD/systems)
+
+| App | Version | Date | Description | File |
+|---|---|---|---|---|
+| Alarm | 0.1.0 | 2026-12-28 | Up to five alarms with days of the week, sound and vibration, and snooze on the side button. Smart wake-up works together with the Sleep app. | [alarm_v0.1.0.sxp](alarm_v0.1.0.sxp) |
+| ClaudeAI | 0.1.1 | 2026-12-28 | Talk to Claude on the watch. Needs your own access key. | [claude_v0.1.1.sxp](claude_v0.1.1.sxp) |
+| Clock | 0.4.10 | 2026-12-29 | 11 full-screen clock faces with battery, weather, forecast and the sun’s path from sunrise to sunset. Swipe up or down to change the face, right for the calendar and holidays, left for settings. | [clock_v0.4.10.sxp](clock_v0.4.10.sxp) |
+| Crypto | 0.1.0 | 2026-12-29 | Prices of eight popular cryptocurrencies in zloty, dollars or euros, with the 24-hour change. Data: CoinGecko, no account needed. | [crypto_v0.1.0.sxp](crypto_v0.1.0.sxp) |
+| Currencies | 0.1.0 | 2026-12-28 | Average exchange rates and the gold price from the National Bank of Poland, the change since the previous table, and a converter when you tap a currency. The latest rates also work offline. | [currencies_v0.1.0.sxp](currencies_v0.1.0.sxp) |
+| Departures | 0.1.0 | 2026-12-28 | Buses, trams and trains from the stop you choose, with live delays where the city provides them. No account needed. Code under the MIT licence. Data: transitous.org/sources. | [departures_v0.1.0.sxp](departures_v0.1.0.sxp) |
+| Football | 0.1.0 | 2026-12-28 | Polish Ekstraklasa, Bundesliga, 2. Bundesliga and the German Cup: fixtures, results, tables, and scorers for the German leagues. No account needed. Data: TheSportsDB and OpenLigaDB. | [football_v0.1.0.sxp](football_v0.1.0.sxp) |
+| Messages | 0.1.0 | 2026-12-28 | Messages from a computer or phone to the watch through ntfy.sh, no account needed, with quick replies. Works while the app is open. Do not send passwords. | [messages_v0.1.0.sxp](messages_v0.1.0.sxp) |
+| Music ID | 0.1.0 | 2026-12-28 | Recognises music with the watch microphone and remembers the latest songs. Needs a free AudioTag key, which you enter on the phone page or in the control panel. | [music-id_v0.1.0.sxp](music-id_v0.1.0.sxp) |
+| Radio | 0.1.0 | 2026-12-28 | MP3 internet stations from around the world: popular in your country, search, favourites and a sleep timer. Keeps playing in the background and with the screen off. | [radio_v0.1.0.sxp](radio_v0.1.0.sxp) |
+| Sleep | 0.2.0 | 2026-12-29 | Tracks sleep from wrist movement: stages and how long they lasted, a nightly score and statistics for 30 nights. Easy on the battery. Checks for snoring a few times an hour and can vibrate gently. Sound is never recorded or sent. Stages are estimates. | [sleep_v0.2.0.sxp](sleep_v0.2.0.sxp) |
+| Steps | 0.1.1 | 2026-12-28 | Today’s steps, a daily goal and a 7-day chart. Also shows approximate distance and calories. | [steps_v0.1.1.sxp](steps_v0.1.1.sxp) |
+| Timer | 0.2.1 | 2026-12-28 | Large digits, pause, quick presets and a flashing screen at the end. Rings from SX Watch 0.4. | [timer_v0.2.1.sxp](timer_v0.2.1.sxp) |
+| Weather | 0.1.0 | 2026-12-28 | Current weather, hourly and 7-day forecast, plus official weather warnings and air quality for Poland. Finds your city by itself, tap its name to change it. No account needed. | [weather_v0.1.0.sxp](weather_v0.1.0.sxp) |
