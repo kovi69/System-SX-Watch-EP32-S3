@@ -5,6 +5,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | App | Version | Date | Description | File |
 |---|---|---|---|---|
 | Alarm | 0.1.0 | 2026-12-28 | Up to five alarms with days of the week, sound and vibration, and snooze on the side button. Smart wake-up works together with the Sleep app. | [alarm_v0.1.0.sxp](alarm_v0.1.0.sxp) |
+| BLE Scanner | 0.1.0 | 2026-12-29 | Nearby Bluetooth LE devices: signal strength, advertisements, services and characteristics, read, write, notifications, cloning, a virtual device of your own and a log. Pauses the phone connection while in use. | [ble-scanner_v0.1.0.sxp](ble-scanner_v0.1.0.sxp) |
 | ClaudeAI | 0.1.1 | 2026-12-28 | Talk to Claude on the watch. Needs your own access key. | [claude_v0.1.1.sxp](claude_v0.1.1.sxp) |
 | Clock | 0.4.11 | 2026-12-29 | 11 full-screen clock faces with battery, weather, forecast and the sun’s path from sunrise to sunset. Swipe up or down to change the face, right for the calendar and holidays, left for settings. | [clock_v0.4.11.sxp](clock_v0.4.11.sxp) |
 | Crypto | 0.1.0 | 2026-12-29 | Prices of eight popular cryptocurrencies in zloty, dollars or euros, with the 24-hour change. Data: CoinGecko, no account needed. | [crypto_v0.1.0.sxp](crypto_v0.1.0.sxp) |
