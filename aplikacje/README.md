@@ -8,6 +8,7 @@ Instaluje się je na zegarku, w aplikacji Sklep. [Przejdź do systemów](https:/
 | ClaudeAI | 0.1.1 | 2026-12-28 | Rozmowa z Claude na zegarku. Klucz ustawiasz w zakładce AI. | [claude_v0.1.1.sxp](claude_v0.1.1.sxp) |
 | Co to gra | 0.1.0 | 2026-12-28 | Rozpoznaje muzykę mikrofonem zegarka, jak Shazam, i pamięta ostatnie utwory. Potrzebuje bezpłatnego klucza AudioTag, wpiszesz go w panelu w zakładce AI albo na stronie w telefonie. | [cotogra_v0.1.0.sxp](cotogra_v0.1.0.sxp) |
 | Kroki | 0.1.1 | 2026-12-28 | Kroki z dzisiaj, cel dzienny i wykres z 7 dni. Pokazuje też przybliżony dystans i kalorie. | [kroki_v0.1.1.sxp](kroki_v0.1.1.sxp) |
+| Krypto | 0.1.0 | 2026-12-29 | Ceny ośmiu popularnych kryptowalut w złotych, dolarach albo euro i zmiana z ostatniej doby. Dane: CoinGecko, bez konta. | [krypto_v0.1.0.sxp](krypto_v0.1.0.sxp) |
 | Mecze | 0.1.0 | 2026-12-28 | Ekstraklasa, Bundesliga, 2. Bundesliga i Puchar Niemiec: kolejki, wyniki, strzelcy lig niemieckich i tabele. Bez konta. Dane: TheSportsDB i OpenLigaDB. | [mecze_v0.1.0.sxp](mecze_v0.1.0.sxp) |
 | Minutnik | 0.2.1 | 2026-12-28 | Duże cyfry, pauza, szybkie czasy i migający ekran na koniec. Dzwoni od SX Watch 0.4. | [minutnik_v0.2.1.sxp](minutnik_v0.2.1.sxp) |
 | Odjazdy | 0.1.0 | 2026-12-28 | Autobusy, tramwaje i pociągi z wybranego przystanku, z opóźnieniami na żywo tam, gdzie miasto je podaje. Bez konta. Kod na licencji MIT. Dane: transitous.org/sources. | [odjazdy_v0.1.0.sxp](odjazdy_v0.1.0.sxp) |
