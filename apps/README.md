@@ -24,7 +24,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Sleep | 0.2.0 | 2026-12-29 | Tracks sleep from wrist movement: stages and how long they lasted, a nightly score and statistics for 30 nights. Easy on the battery. Checks for snoring a few times an hour and can vibrate gently. Sound is never recorded or sent. Stages are estimates. | [sleep_v0.2.0.sxp](sleep_v0.2.0.sxp) |
 | Sound Test | 0.5.0 | 2026-12-30 | Step 1: the watch plays tones from 2 to 22 kHz, records itself and shows which band it hears best. The recording stays in memory and is deleted after the calculation. | [sound-test_v0.5.0.sxp](sound-test_v0.5.0.sxp) |
 | Steps | 0.1.1 | 2026-12-28 | Today’s steps, a daily goal and a 7-day chart. Also shows approximate distance and calories. | [steps_v0.1.1.sxp](steps_v0.1.1.sxp) |
-| SX Mouse BT | 0.3.0 | 2026-12-30 |  | [mysz_v0.3.0.sxp](mysz_v0.3.0.sxp) |
+| SX Mouse BT | 0.4.0 | 2026-12-30 |  | [mysz_v0.4.0.sxp](mysz_v0.4.0.sxp) |
 | Timer | 0.2.1 | 2026-12-28 | Large digits, pause, quick presets and a flashing screen at the end. Rings from SX Watch 0.4. | [timer_v0.2.1.sxp](timer_v0.2.1.sxp) |
 | Translator | 0.1.0 | 2026-12-29 | Translates typed text between 16 languages, shows the result in large letters and remembers recent ones. 5000 free characters a day from MyMemory, no account needed. Do not enter private data. | [translator_v0.1.0.sxp](translator_v0.1.0.sxp) |
 | Weather | 0.1.0 | 2026-12-28 | Current weather, hourly and 7-day forecast, plus official weather warnings and air quality for Poland. Finds your city by itself, tap its name to change it. No account needed. | [weather_v0.1.0.sxp](weather_v0.1.0.sxp) |
