@@ -4,6 +4,7 @@
 
 | Version | Type | Date | File |
 |---|---|---|---|
+| [1.0.7](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/tag/v1.0.7) | test | 2026-12-30 | [sx_watch_v1.0.7.bin](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/download/v1.0.7/sx_watch_v1.0.7.bin) |
 | [1.0.6](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/tag/v1.0.6) | test | 2026-12-30 | [sx_watch_v1.0.6.bin](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/download/v1.0.6/sx_watch_v1.0.6.bin) |
 | [1.0.5](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/tag/v1.0.5) | test | 2026-12-30 | [sx_watch_v1.0.5.bin](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/download/v1.0.5/sx_watch_v1.0.5.bin) |
 | [1.0.4](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/tag/v1.0.4) | test | 2026-12-30 | [sx_watch_v1.0.4.bin](https://github.com/kovi69/System-SX-Watch-EP32-S3/releases/download/v1.0.4/sx_watch_v1.0.4.bin) |
