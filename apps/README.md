@@ -14,7 +14,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Dyktafon | 0.1.0 | 2026-12-30 |  | [dyktafon_v0.1.0.sxp](dyktafon_v0.1.0.sxp) |
 | Football | 0.1.0 | 2026-12-28 | Polish Ekstraklasa, Bundesliga, 2. Bundesliga and the German Cup: fixtures, results, tables, and scorers for the German leagues. No account needed. Data: TheSportsDB and OpenLigaDB. | [football_v0.1.0.sxp](football_v0.1.0.sxp) |
 | Galeria | 0.1.0 | 2026-12-30 |  | [galeria_v0.1.0.sxp](galeria_v0.1.0.sxp) |
-| Mapy | 0.2.1 | 2026-12-30 |  | [mapy_v0.2.1.sxp](mapy_v0.2.1.sxp) |
+| Mapy | 0.2.2 | 2026-12-30 |  | [mapy_v0.2.2.sxp](mapy_v0.2.2.sxp) |
 | Messages | 0.1.0 | 2026-12-28 | Messages from a computer or phone to the watch through ntfy.sh, no account needed, with quick replies. Works while the app is open. Do not send passwords. | [messages_v0.1.0.sxp](messages_v0.1.0.sxp) |
 | Monitor | 0.1.0 | 2026-12-29 | Processor, memory, battery, charging, Wi-Fi, Bluetooth and system, with live charts. Shows the charging stage and speed and what keeps the processor busy. Measures only while open. | [monitor_v0.1.0.sxp](monitor_v0.1.0.sxp) |
 | Music ID | 0.1.0 | 2026-12-28 | Recognises music with the watch microphone and remembers the latest songs. Needs a free AudioTag key, which you enter on the phone page or in the control panel. | [music-id_v0.1.0.sxp](music-id_v0.1.0.sxp) |
