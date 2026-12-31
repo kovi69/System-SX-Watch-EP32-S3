@@ -29,3 +29,4 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Timer | 0.2.1 | 2026-12-28 | Large digits, pause, quick presets and a flashing screen at the end. Rings from SX Watch 0.4. | [timer_v0.2.1.sxp](timer_v0.2.1.sxp) |
 | Translator | 0.1.0 | 2026-12-29 | Translates typed text between 16 languages, shows the result in large letters and remembers recent ones. 5000 free characters a day from MyMemory, no account needed. Do not enter private data. | [translator_v0.1.0.sxp](translator_v0.1.0.sxp) |
 | Weather | 0.2.0 | 2026-12-31 | Current weather, hourly and 7-day forecast, plus official weather warnings and air quality for Poland. Finds your city by itself, tap its name to change it. No account needed. | [weather_v0.2.0.sxp](weather_v0.2.0.sxp) |
+| Woda | 0.1.0 | 2026-12-31 |  | [woda_v0.1.0.sxp](woda_v0.1.0.sxp) |
