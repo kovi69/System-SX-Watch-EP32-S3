@@ -26,8 +26,8 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Muzyka | 0.2.0 | 2026-12-30 |  | [muzyka_v0.2.0.sxp](muzyka_v0.2.0.sxp) |
 | Network Scanner | 0.2.0 | 2026-12-30 | Devices on your own Wi-Fi: name, maker, kind, system, open ports and service versions, with known vulnerabilities (CVE, CVSS, KEV, EPSS, Exploit-DB). It only checks. Data: maclookup.app, cvedb.shodan.io. | [network-scanner_v0.2.0.sxp](network-scanner_v0.2.0.sxp) |
 | Oddech | 0.1.0 | 2026-12-31 |  | [oddech_v0.1.0.sxp](oddech_v0.1.0.sxp) |
-| Pilot | 0.2.0 | 2026-12-31 |  | [pilot_v0.2.0.sxp](pilot_v0.2.0.sxp) |
 | Radio | 0.2.0 | 2026-12-31 | MP3 internet stations from around the world: popular in your country, search, favourites and a sleep timer. Keeps playing in the background and with the screen off. | [radio_v0.2.0.sxp](radio_v0.2.0.sxp) |
+| Remote | 0.2.1 | 2026-12-31 | TV and presentation remote: Fire TV, Google TV, Apple TV and Samsung over Bluetooth, Roku over Wi-Fi. Pick them with switches; each remote has its own screen, swipe sideways: arrows with OK, back, home, playback, volume. Needs SX Watch 1.0.11. | [remote_v0.2.1.sxp](remote_v0.2.1.sxp) |
 | Sleep | 0.2.0 | 2026-12-29 | Tracks sleep from wrist movement: stages and how long they lasted, a nightly score and statistics for 30 nights. Easy on the battery. Checks for snoring a few times an hour and can vibrate gently. Sound is never recorded or sent. Stages are estimates. | [sleep_v0.2.0.sxp](sleep_v0.2.0.sxp) |
 | Sound Test | 0.5.0 | 2026-12-30 | Step 1: the watch plays tones from 2 to 22 kHz, records itself and shows which band it hears best. The recording stays in memory and is deleted after the calculation. | [sound-test_v0.5.0.sxp](sound-test_v0.5.0.sxp) |
 | Steps | 0.2.0 | 2026-12-31 | Today’s steps, a daily goal and a 7-day chart. Also shows approximate distance and calories. | [steps_v0.2.0.sxp](steps_v0.2.0.sxp) |
