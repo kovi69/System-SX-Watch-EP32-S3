@@ -18,6 +18,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Gry | 0.1.0 | 2026-12-31 |  | [gry_v0.1.0.sxp](gry_v0.1.0.sxp) |
 | Kalendarz | 0.1.0 | 2026-12-31 |  | [kalendarz_v0.1.0.sxp](kalendarz_v0.1.0.sxp) |
 | Kalkulator | 0.1.0 | 2026-12-30 |  | [kalkulator_v0.1.0.sxp](kalkulator_v0.1.0.sxp) |
+| Karty | 0.1.0 | 2026-12-31 |  | [karty_v0.1.0.sxp](karty_v0.1.0.sxp) |
 | Mapy | 0.2.2 | 2026-12-30 |  | [mapy_v0.2.2.sxp](mapy_v0.2.2.sxp) |
 | Messages | 0.1.0 | 2026-12-28 | Messages from a computer or phone to the watch through ntfy.sh, no account needed, with quick replies. Works while the app is open. Do not send passwords. | [messages_v0.1.0.sxp](messages_v0.1.0.sxp) |
 | Monitor | 0.1.0 | 2026-12-29 | Processor, memory, battery, charging, Wi-Fi, Bluetooth and system, with live charts. Shows the charging stage and speed and what keeps the processor busy. Measures only while open. | [monitor_v0.1.0.sxp](monitor_v0.1.0.sxp) |
