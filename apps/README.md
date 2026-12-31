@@ -14,6 +14,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Dyktafon | 0.1.0 | 2026-12-30 |  | [dyktafon_v0.1.0.sxp](dyktafon_v0.1.0.sxp) |
 | Football | 0.1.0 | 2026-12-28 | Polish Ekstraklasa, Bundesliga, 2. Bundesliga and the German Cup: fixtures, results, tables, and scorers for the German leagues. No account needed. Data: TheSportsDB and OpenLigaDB. | [football_v0.1.0.sxp](football_v0.1.0.sxp) |
 | Galeria | 0.1.0 | 2026-12-30 |  | [galeria_v0.1.0.sxp](galeria_v0.1.0.sxp) |
+| Kalendarz | 0.1.0 | 2026-12-31 |  | [kalendarz_v0.1.0.sxp](kalendarz_v0.1.0.sxp) |
 | Kalkulator | 0.1.0 | 2026-12-30 |  | [kalkulator_v0.1.0.sxp](kalkulator_v0.1.0.sxp) |
 | Mapy | 0.2.2 | 2026-12-30 |  | [mapy_v0.2.2.sxp](mapy_v0.2.2.sxp) |
 | Messages | 0.1.0 | 2026-12-28 | Messages from a computer or phone to the watch through ntfy.sh, no account needed, with quick replies. Works while the app is open. Do not send passwords. | [messages_v0.1.0.sxp](messages_v0.1.0.sxp) |
