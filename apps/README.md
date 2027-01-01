@@ -15,7 +15,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Football | 0.1.0 | 2026-12-28 | Polish Ekstraklasa, Bundesliga, 2. Bundesliga and the German Cup: fixtures, results, tables, and scorers for the German leagues. No account needed. Data: TheSportsDB and OpenLigaDB. | [football_v0.1.0.sxp](football_v0.1.0.sxp) |
 | Galeria | 0.1.0 | 2026-12-30 |  | [galeria_v0.1.0.sxp](galeria_v0.1.0.sxp) |
 | Gry | 0.1.0 | 2026-12-31 |  | [gry_v0.1.0.sxp](gry_v0.1.0.sxp) |
-| Home | 0.3.0 | 2027-01-01 | Your home on the watch: Smart Life (Tuya) via QR code login, Tapo on your network and Home Assistant in one list with a brand badge. Switch on and off with one tap. Passwords and tokens stay only on the watch. Needs SX Watch 1.0.14. | [home_v0.3.0.sxp](home_v0.3.0.sxp) |
+| Home | 0.3.1 | 2027-01-01 | Your home on the watch: Smart Life (Tuya) via QR code login, Tapo on your network and Home Assistant in one list with a brand badge. Switch on and off with one tap. Passwords and tokens stay only on the watch. Needs SX Watch 1.0.14. | [home_v0.3.1.sxp](home_v0.3.1.sxp) |
 | Kalendarz | 0.1.0 | 2026-12-31 |  | [kalendarz_v0.1.0.sxp](kalendarz_v0.1.0.sxp) |
 | Kalkulator | 0.1.0 | 2026-12-30 |  | [kalkulator_v0.1.0.sxp](kalkulator_v0.1.0.sxp) |
 | Karty | 0.1.0 | 2026-12-31 |  | [karty_v0.1.0.sxp](karty_v0.1.0.sxp) |
