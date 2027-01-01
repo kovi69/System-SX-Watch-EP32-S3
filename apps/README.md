@@ -25,6 +25,7 @@ Install these on the watch, in the Store app. [System versions](https://github.c
 | Music ID | 0.1.0 | 2026-12-28 | Recognises music with the watch microphone and remembers the latest songs. Needs a free AudioTag key, which you enter on the phone page or in the control panel. | [music-id_v0.1.0.sxp](music-id_v0.1.0.sxp) |
 | Muzyka | 0.2.0 | 2026-12-30 |  | [muzyka_v0.2.0.sxp](muzyka_v0.2.0.sxp) |
 | Network Scanner | 0.2.0 | 2026-12-30 | Devices on your own Wi-Fi: name, maker, kind, system, open ports and service versions, with known vulnerabilities (CVE, CVSS, KEV, EPSS, Exploit-DB). It only checks. Data: maclookup.app, cvedb.shodan.io. | [network-scanner_v0.2.0.sxp](network-scanner_v0.2.0.sxp) |
+| OBD Scan | 0.1.0 | 2027-01-01 |  | [obd_v0.1.0.sxp](obd_v0.1.0.sxp) |
 | Oddech | 0.1.0 | 2026-12-31 |  | [oddech_v0.1.0.sxp](oddech_v0.1.0.sxp) |
 | Podcasty | 0.5.0 | 2027-01-01 |  | [podcasty_v0.5.0.sxp](podcasty_v0.5.0.sxp) |
 | Radio | 0.4.0 | 2027-01-01 | MP3 internet stations from around the world: popular in your country, search, favourites and a sleep timer. Keeps playing in the background and with the screen off. | [radio_v0.4.0.sxp](radio_v0.4.0.sxp) |
